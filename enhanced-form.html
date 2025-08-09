@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced Form Example</title>
+</head>
+<body>
+    <header>
+        <h1>Welcome to My HTML5 Showcase</h1>
+        <p>This page demonstrates lists, tables, embedded media, and a complete HTML5 form with validation.</p>
+    </header>
+
+    <!-- Lists Section -->
+    <section>
+        <h2>My Hobbies</h2>
+        <ul>
+            <li>Reading books</li>
+            <li>Coding and building websites</li>
+            <li>Listening to music</li>
+        </ul>
+
+        <h2>Steps to Bake a Cake</h2>
+        <ol>
+            <li>Preheat the oven to 180°C (350°F).</li>
+            <li>Mix flour, sugar, eggs, and butter.</li>
+            <li>Bake for 30 minutes.</li>
+            <li>Let it cool and serve.</li>
+        </ol>
+    </section>
+
+    <!-- Table Section -->
+    <section>
+        <h2>Weekly Schedule</h2>
+        <table border="1" cellpadding="5">
+            <thead>
+                <tr>
+                    <th>Day</th>
+                    <th>Activity</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Monday</td>
+                    <td>Work on coding projects</td>
+                </tr>
+                <tr>
+                    <td>Tuesday</td>
+                    <td>Gym and exercise</td>
+                </tr>
+                <tr>
+                    <td>Wednesday</td>
+                    <td>Attend online courses</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Media Section -->
+    <section>
+        <h2>Media Examples</h2>
+        <img src="https://via.placeholder.com/300" alt="Sample image" width="300">
+        <br><br>
+        <audio controls>
+            <source src="sample-audio.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+        <br><br>
+        <video width="320" height="240" controls>
+            <source src="sample-video.mp4" type="video/mp4">
+            Your browser does not support the video element.
+        </video>
+    </section>
+
+    <!-- Form Section -->
+    <section>
+        <h2>Registration Form</h2>
+        <form action="#" method="post">
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required minlength="3"><br><br>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="example@mail.com" required autocomplete="email"><br><br>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required minlength="6" placeholder="Min 6 characters"><br><br>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10 digits" required><br><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Preferences</legend>
+
+                <label for="country">Country:</label>
+                <select id="country" name="country" required>
+                    <option value="">--Select Country--</option>
+                    <option value="kenya">Kenya</option>
+                    <option value="usa">USA</option>
+                    <option value="uk">UK</option>
+                </select><br><br>
+
+                <label>Gender:</label>
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">Female</label><br><br>
+
+                <label for="newsletter">Subscribe to newsletter:</label>
+                <input type="checkbox" id="newsletter" name="newsletter"><br><br>
+            </fieldset>
+
+            <fieldset>
+                <legend>Other Information</legend>
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" required><br><br>
+
+                <label for="comments">Comments:</label><br>
+                <textarea id="comments" name="comments" rows="4" cols="50" placeholder="Your message here..."></textarea><br><br>
+
+                <label for="readonly">Reference Code:</label>
+                <input type="text" id="readonly" name="readonly" value="ABC123" readonly>
+            </fieldset>
+
+            <br>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+</body>
+</html>
